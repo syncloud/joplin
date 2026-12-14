@@ -6,11 +6,11 @@ local nginx = '1.30.7';
 local go = '1.27.3';
 local debian = 'trixie-slim';
 local python = '3.12-slim-bookworm';
-local platform = '26.10.02';
+local platform = '26.12.01';
 local playwright = 'mcr.microsoft.com/playwright:v1.59.1-jammy';
 local store_publisher = 'stable-366';
-local distros = ['bookworm', 'buster'];
-local distro_default = 'bookworm';
+local distros = ['trixie', 'bookworm'];
+local distro_default = 'trixie';
 
 local platform_image(distro) =
   'syncloud/platform-' + distro + ':' + platform;
